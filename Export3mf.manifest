@@ -1,0 +1,12 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"addin",
+	"author":	"Volodymyr Doba <volodymyr.doba@gmail.com>",
+	"description":	{
+		"":	"Export each visible component as a separate .3mf file ready for 3D printing, with high mesh refinement"
+	},
+	"version":	"1.0.0",
+	"supportedOS":	"mac",
+	"editEnabled":	true,
+	"iconFilename":	"ScriptIcon.svg"
+}

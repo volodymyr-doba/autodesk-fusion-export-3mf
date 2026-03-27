@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="topFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5BC8F5"/>
+      <stop offset="100%" stop-color="#0696D7"/>
+    </linearGradient>
+    <linearGradient id="leftFace" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0471A6"/>
+      <stop offset="100%" stop-color="#035E8A"/>
+    </linearGradient>
+    <linearGradient id="rightFace" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0696D7"/>
+      <stop offset="100%" stop-color="#0471A6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cube top face -->
+  <polygon points="32,2 62,18 32,34 2,18" fill="url(#topFace)"/>
+  <!-- Cube left face -->
+  <polygon points="2,18 32,34 32,62 2,46" fill="url(#leftFace)"/>
+  <!-- Cube right face -->
+  <polygon points="62,18 32,34 32,62 62,46" fill="url(#rightFace)"/>
+
+  <!-- Edge highlights -->
+  <polygon points="32,2 62,18 32,34 2,18" fill="none" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.4"/>
+  <line x1="32" y1="34" x2="32" y2="62" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.3"/>
+</svg>
